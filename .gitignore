@@ -1,0 +1,18 @@
+# Project documentation
+docs/
+
+# Figma design files
+*.fig
+
+# Claude instructions
+CLAUDE.md
+CLAUDE.local.md
+
+# macOS files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Claude Code Desktop files
+.claude/
